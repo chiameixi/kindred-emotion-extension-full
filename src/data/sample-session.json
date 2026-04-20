@@ -1,0 +1,10 @@
+{
+  "participants": [
+    { "id": "user-1", "state": ["joy", "trust", "anticipation"] },
+    { "id": "user-2", "state": ["joy", "trust"] },
+    { "id": "user-3", "state": ["trust", "anticipation", "surprise"] },
+    { "id": "user-4", "state": ["joy", "trust"] },
+    { "id": "user-5", "state": ["joy", "anticipation"] }
+  ],
+  "updatedAt": "2026-04-16T00:00:00Z"
+}

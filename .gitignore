@@ -1,0 +1,9 @@
+AGENT.md 
+node_modules/
+*.js.map
+.env
+.env.*
+.DS_Store
+*.log
+.cache/
+.claude/
